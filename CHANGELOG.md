@@ -5,6 +5,11 @@ Notable changes to Midden are recorded here. This project follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Replaced the retired USGS Imagery Topo basemap (`USGSImageryTopo`) in the spatial-extent maps with USGS
+  Imagery (`USGSImageryOnly`), which is now the default layer.
+
 ## [1.0.0] - 2026-09-18
 
 ### Added

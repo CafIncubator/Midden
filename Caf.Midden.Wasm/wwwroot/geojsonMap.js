@@ -1,6 +1,6 @@
 ﻿// Creates the USGS tile layers shared by the read-only and editable maps
 export function createBaseLayers() {
-    var usgsSat = L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}', {
+    var usgsImagery = L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}', {
         maxNativeZoom: 15,
         maxZoom: 19,
         attribution: 'Tiles courtesy of the <a href="https://usgs.gov/">U.S. Geological Survey</a>'
@@ -23,10 +23,10 @@ export function createBaseLayers() {
     });
 
     return {
-        layers: [usgsSat],
+        layers: [usgsImagery],
         baseMaps: {
             'USGS Topo': usgsTopo,
-            'USGS Imagery Topo': usgsSat,
+            'USGS Imagery': usgsImagery,
             'ESRI Imagery': esriImagery,
             'OpenStreetMap': osm
         }
